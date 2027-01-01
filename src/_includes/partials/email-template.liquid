@@ -1,0 +1,26 @@
+{%- comment -%}
+  Text people copy into an e-mail, used instead of a form to keep bots out.
+  Expects: emailText, emailSubject, emailTo. The page locale picks the language.
+{%- endcomment -%}
+{%- assign emailText = emailText | strip -%}
+{%- assign mailSubject = emailSubject | url_encode | replace: "+", "%20" -%}
+{%- assign mailBody = emailText | url_encode | replace: "+", "%20" | replace: "%0A", "%0D%0A" -%}
+<ol>
+{%- if locale == "nl" %}
+  <li>Kopieer de tekst hieronder, of open hem direct in je e-mailprogramma.</li>
+  <li>Vul je gegevens in achter de dubbele punten.</li>
+  <li>Mail het naar <a href="mailto:{{ emailTo }}">{{ emailTo }}</a> met als onderwerp “{{ emailSubject }}”.</li>
+{%- else %}
+  <li>Copy the text below, or open it directly in your e-mail program.</li>
+  <li>Fill in your details after the colons.</li>
+  <li>E-mail it to <a href="mailto:{{ emailTo }}">{{ emailTo }}</a> with the subject “{{ emailSubject }}”.</li>
+{%- endif %}
+</ol>
+
+<pre class="email-template" id="email-template">{{ emailText | escape }}</pre>
+
+<p>
+  <button type="button" class="button" id="copy-email-template" data-copied="{% if locale == "nl" %}Gekopieerd!{% else %}Copied!{% endif %}" data-failed="{% if locale == "nl" %}Kopiëren lukte niet. De tekst is geselecteerd, dus je kunt hem zelf kopiëren.{% else %}Copying failed. The text is selected, so you can copy it yourself.{% endif %}" hidden>{% if locale == "nl" %}Kopieer de tekst{% else %}Copy the text{% endif %}</button>
+  <a class="button" href="mailto:{{ emailTo }}?subject={{ mailSubject }}&amp;body={{ mailBody }}">{% if locale == "nl" %}Open in e-mailprogramma{% else %}Open in e-mail program{% endif %}</a>
+  <span id="copy-email-template-status" role="status"></span>
+</p>

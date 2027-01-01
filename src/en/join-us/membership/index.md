@@ -46,7 +46,7 @@ These are discounts we've been able to get for our front-end community. You don'
 - **[JS Nation / React Summit combo tickets](/en/activities/2026/syntax-amsterdam-2026)** — 15% off with promo code **SYNTAX**
 - **[NodeConf.eu](/en/activities/2026/nodeconf-eu-2026)** (29–30 September, Bologna) — 15% off (€372.28 instead of €437.98 incl. VAT) via our [community discount link](https://ti.to/apropos/nodeconf-eu-2026/discount/community_fronteers)
 
-You can register as a member via the [registration form](/en/join-us/sign-up/).
+You can [register as a member by e-mail](/en/join-us/).
 
 ## Cancelling membership
 

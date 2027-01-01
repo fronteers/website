@@ -26,7 +26,7 @@ heroSlogan: ""
 
 ## Werkwijze & plaatsing
 
-- U kunt een vacature plaatsen via het formulier. Om een vacature toe te voegen hebben we een aantal gegevens nodig, zoals bedrijfsnaam, factuuradres, contactpersoon en een e-mailadres;
+- U kunt een vacature [per e-mail insturen](/nl/werk-en-freelance/vacature-plaatsen/). Om een vacature toe te voegen hebben we een aantal gegevens nodig, zoals bedrijfsnaam, factuuradres, contactpersoon en een e-mailadres;
 - Na goedkeuring per e-mail kunt u de vacaturetekst en eventuele afbeeldingen mailen;
 - Het is mogelijk om de vacature in zowel Nederlands als Engels te plaatsen. U dient dan wel beide vertalingen aan te leveren;
 - De tekst kan koppen, alinea's, lijsten, tabellen, links en (contact)formulieren bevatten; deze worden gepresenteerd in de Fronteers huisstijl;
@@ -38,5 +38,5 @@ heroSlogan: ""
 
 ## Doorlooptijd
 
-- De plaatsing van de vacature vindt plaats door vrijwilligers. U gaat er expliciet mee akkoord dat plaatsing hierdoor meerdere dagen in beslag kan nemen; 
+- De plaatsing van de vacature vindt plaats door vrijwilligers. U gaat er expliciet mee akkoord dat plaatsing hierdoor meerdere dagen in beslag kan nemen;
 - Zeker in drukke periodes (bijvoorbeeld rond de conferentie) wordt druk om dit proces te versnellen niet op prijs gesteld.

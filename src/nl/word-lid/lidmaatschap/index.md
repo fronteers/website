@@ -47,7 +47,7 @@ Dit zijn kortingen die we hebben kunnen regelen voor Nederlandse/Belgische front
 - **[JS Nation / React Summit-combitickets](/nl/activiteiten/2026/syntax-amsterdam-2026)** — 15% korting met promocode **SYNTAX**
 - **[NodeConf.eu](/nl/activiteiten/2026/nodeconf-eu-2026)** (29–30 september, Bologna) — 15% korting (€372,28 in plaats van €437,98 incl. btw) via onze [communitykortingslink](https://ti.to/apropos/nodeconf-eu-2026/discount/community_fronteers)
 
-Je kunt je aanmelden als lid via het [inschrijfformulier](/nl/word-lid/).
+Je kunt je [per e-mail aanmelden als lid](/nl/word-lid/).
 
 ## Lidmaatschap opzeggen
 
