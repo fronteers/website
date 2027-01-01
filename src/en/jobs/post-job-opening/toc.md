@@ -25,7 +25,7 @@ excludeFromCollection: true
 
 ## Method & placement
 
-- You can add a vacancy using the form. To add a vacancy we need some information, such as company name, billing address, contact person and an email address;
+- You can [submit a vacancy by e-mail](/en/jobs/post-job-opening/). To add a vacancy we need some information, such as company name, billing address, contact person and an email address;
 - After approval by e-mail, you can e-mail the vacancy text and any images;
 - It's possible to place the vacancy in both English and Dutch. You need to provide both translations;
 - The text can contain headings, paragraphs, lists, tables, links and (contact) forms; these are presented in the Fronteers house style;

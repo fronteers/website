@@ -5,7 +5,7 @@ key: terms-and-conditions
 heroSlogan: "By becoming a member you support Fronteers's activities financially."
 ---
 
-Fronteers is a non-profit organisation under Dutch law. Anyone can become a member by filling out the form below. The contribution is {{ general-info.contribution }} per year, which includes 21% Dutch VAT. Those who become member after 30th of June pay {{ general-info.contribution_discounted }}, again including 21% Dutch VAT. Students pay half price. Our invoices are denominated in euros.
+Fronteers is a non-profit organisation under Dutch law. Anyone can become a member by [signing up by e-mail](/en/join-us/). The contribution is {{ general-info.contribution }} per year, which includes 21% Dutch VAT. Those who become member after 30th of June pay {{ general-info.contribution_discounted }}, again including 21% Dutch VAT. Students pay half price. Our invoices are denominated in euros.
 
 By becoming a member you support Fronteers's activities financially.
 

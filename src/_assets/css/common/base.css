@@ -67,6 +67,18 @@ picture {
   white-space: preserve;
 }
 
+.email-template {
+  padding: 1rem;
+  border: 2px solid var(--lilac);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+#copy-email-template {
+  border: 0;
+  cursor: pointer;
+}
+
 .pre-formatted p {
   margin: 0;
 }
